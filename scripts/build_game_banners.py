@@ -3,7 +3,8 @@
 
 Every game gets one SVG banner, assets/games/<slug>.svg, drawn in that game's
 own colours from its real art: a gameplay crop from the live build, and the
-official logo where the game has one. On top runs a small looping animation
+game's logo where it has one (Boss Hunters' logo is drawn by
+scripts/build_boss_hunters_logo.py). On top runs a small looping animation
 of something you do in that game. assets/games/header.svg is the title card
 of the section.
 
